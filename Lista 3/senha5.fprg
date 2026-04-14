@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 03:35:30 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODIwOzIwMjYtMDQtMTM7IjAzOjEzOjA0ICI7Mjg0NQ=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODIwOzIwMjYtMDQtMTM7IjAzOjMyOjA0ICI7MTsyOTU0"/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwNzg3OzIwMjYtMDQtMTM7IjAzOjM1OjMwICI7MjsyOTY5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome, senha" type="String" array="False" size=""/>
+            <output expression="&quot;Escreva seu nome&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Escreva sua senha&quot;" newline="True"/>
+            <input variable="senha"/>
+            <if expression="senha = &quot;acb23&quot;">
+                <then>
+                    <output expression="&quot; a senha correta&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;senha incorreta&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

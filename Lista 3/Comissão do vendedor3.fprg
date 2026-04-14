@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 03:04:39 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwNzg3OzIwMjYtMDQtMTM7IjAyOjA1OjI3ICI7Mjg2Mg=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwNzg3OzIwMjYtMDQtMTM7IjAzOjA0OjM5ICI7NDsyOTc2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valordoProduto, comissaodoVendedor" type="Real" array="False" size=""/>
+            <output expression="&quot;Informe o valor do produto: &quot;" newline="True"/>
+            <input variable="valordoProduto"/>
+            <if expression="valordoProduto&lt;= 5000">
+                <then>
+                    <assign variable="comissaodoVendedor" expression="valordoProduto * 0.05"/>
+                </then>
+                <else>
+                    <assign variable="comissaodoVendedor" expression="valordoProduto * 0.10"/>
+                </else>
+            </if>
+            <output expression="&quot;A comiss&#227;o do vendedor ser&#225;: R$&quot; &amp; comissaodoVendedor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

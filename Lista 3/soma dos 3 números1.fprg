@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 01:56:42 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwNzg3OzIwMjYtMDQtMTM7IjAxOjI0OjQ4ICI7Mjg2NQ=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwNzg3OzIwMjYtMDQtMTM7IjAxOjU2OjQyICI7MjsyOTcz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N1, N2, N3, resultado" type="Real" array="False" size=""/>
+            <output expression="&quot;Escreva o valor 1&quot;" newline="True"/>
+            <input variable="N1"/>
+            <output expression="&quot;Escreva o valor 2&quot;" newline="True"/>
+            <input variable="N2"/>
+            <output expression="&quot;Escreva o valor 3&quot;" newline="True"/>
+            <input variable="N3"/>
+            <assign variable="resultado" expression="N1 + N2 + N3"/>
+            <output expression="&quot;A soma dos tr&#234;s n&#250;meros &#233; igual a: &quot; &amp; resultado" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
